@@ -1,0 +1,200 @@
+[
+  {
+    "movie": "diffusion_gaussian",
+    "variant": "trainable_cauchy",
+    "seed": 0,
+    "relative_L2_percent": 0.6804401894630309
+  },
+  {
+    "movie": "diffusion_gaussian",
+    "variant": "trainable_cauchy",
+    "seed": 1,
+    "relative_L2_percent": 0.6726952218702279
+  },
+  {
+    "movie": "diffusion_gaussian",
+    "variant": "trainable_cauchy",
+    "seed": 2,
+    "relative_L2_percent": 0.6941803013443881
+  },
+  {
+    "movie": "diffusion_gaussian",
+    "variant": "trainable_cauchy",
+    "seed": 3,
+    "relative_L2_percent": 0.6894569055840579
+  },
+  {
+    "movie": "diffusion_gaussian",
+    "variant": "trainable_cauchy",
+    "seed": 4,
+    "relative_L2_percent": 0.663694836351705
+  },
+  {
+    "movie": "local_AE_2",
+    "variant": "trainable_cauchy",
+    "seed": 0,
+    "relative_L2_percent": 6.979129411017583
+  },
+  {
+    "movie": "local_AE_2",
+    "variant": "trainable_cauchy",
+    "seed": 1,
+    "relative_L2_percent": 7.021113050023401
+  },
+  {
+    "movie": "local_AE_2",
+    "variant": "trainable_cauchy",
+    "seed": 2,
+    "relative_L2_percent": 7.05771773174279
+  },
+  {
+    "movie": "local_H_3",
+    "variant": "trainable_cauchy",
+    "seed": 0,
+    "relative_L2_percent": 12.37829272902302
+  },
+  {
+    "movie": "local_H_3",
+    "variant": "trainable_cauchy",
+    "seed": 1,
+    "relative_L2_percent": 12.781196728529668
+  },
+  {
+    "movie": "local_H_3",
+    "variant": "trainable_cauchy",
+    "seed": 2,
+    "relative_L2_percent": 12.446646039381012
+  },
+  {
+    "movie": "diffusion_gaussian",
+    "variant": "fixed_cauchy",
+    "seed": 0,
+    "relative_L2_percent": 1.2057291403139592
+  },
+  {
+    "movie": "diffusion_gaussian",
+    "variant": "fixed_scale_tanh",
+    "seed": 0,
+    "relative_L2_percent": 4.79600168901658
+  },
+  {
+    "movie": "diffusion_gaussian",
+    "variant": "fixed_cauchy",
+    "seed": 1,
+    "relative_L2_percent": 1.1689240146866127
+  },
+  {
+    "movie": "diffusion_gaussian",
+    "variant": "fixed_scale_tanh",
+    "seed": 1,
+    "relative_L2_percent": 4.9590779578333155
+  },
+  {
+    "movie": "diffusion_gaussian",
+    "variant": "fixed_cauchy",
+    "seed": 2,
+    "relative_L2_percent": 1.29425009029571
+  },
+  {
+    "movie": "diffusion_gaussian",
+    "variant": "fixed_scale_tanh",
+    "seed": 2,
+    "relative_L2_percent": 4.781699475633785
+  },
+  {
+    "movie": "diffusion_gaussian",
+    "variant": "fixed_cauchy",
+    "seed": 3,
+    "relative_L2_percent": 1.2214870968241192
+  },
+  {
+    "movie": "diffusion_gaussian",
+    "variant": "fixed_scale_tanh",
+    "seed": 3,
+    "relative_L2_percent": 4.836887750556269
+  },
+  {
+    "movie": "diffusion_gaussian",
+    "variant": "fixed_cauchy",
+    "seed": 4,
+    "relative_L2_percent": 1.284517689995196
+  },
+  {
+    "movie": "diffusion_gaussian",
+    "variant": "fixed_scale_tanh",
+    "seed": 4,
+    "relative_L2_percent": 4.797596671346451
+  },
+  {
+    "movie": "local_AE_2",
+    "variant": "fixed_cauchy",
+    "seed": 0,
+    "relative_L2_percent": 8.975278985830348
+  },
+  {
+    "movie": "local_AE_2",
+    "variant": "fixed_scale_tanh",
+    "seed": 0,
+    "relative_L2_percent": 9.43851662181696
+  },
+  {
+    "movie": "local_AE_2",
+    "variant": "fixed_cauchy",
+    "seed": 1,
+    "relative_L2_percent": 9.58740283456059
+  },
+  {
+    "movie": "local_AE_2",
+    "variant": "fixed_scale_tanh",
+    "seed": 1,
+    "relative_L2_percent": 8.760590516422988
+  },
+  {
+    "movie": "local_AE_2",
+    "variant": "fixed_cauchy",
+    "seed": 2,
+    "relative_L2_percent": 8.903915585184945
+  },
+  {
+    "movie": "local_AE_2",
+    "variant": "fixed_scale_tanh",
+    "seed": 2,
+    "relative_L2_percent": 8.927651481820634
+  },
+  {
+    "movie": "local_H_3",
+    "variant": "fixed_cauchy",
+    "seed": 0,
+    "relative_L2_percent": 12.980570817044068
+  },
+  {
+    "movie": "local_H_3",
+    "variant": "fixed_scale_tanh",
+    "seed": 0,
+    "relative_L2_percent": 12.857908767647725
+  },
+  {
+    "movie": "local_H_3",
+    "variant": "fixed_cauchy",
+    "seed": 1,
+    "relative_L2_percent": 12.896399742992411
+  },
+  {
+    "movie": "local_H_3",
+    "variant": "fixed_scale_tanh",
+    "seed": 1,
+    "relative_L2_percent": 13.126735351979375
+  },
+  {
+    "movie": "local_H_3",
+    "variant": "fixed_cauchy",
+    "seed": 2,
+    "relative_L2_percent": 13.011968137417675
+  },
+  {
+    "movie": "local_H_3",
+    "variant": "fixed_scale_tanh",
+    "seed": 2,
+    "relative_L2_percent": 13.1167243866453
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "glutamate-supplementary-svg-renderer",
+  "private": true,
+  "description": "Raster export for the supplementary figure panels",
+  "dependencies": {"sharp": "0.35.5"}
+}
