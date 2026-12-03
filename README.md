@@ -1,46 +1,38 @@
-# Figures for physics-informed reconstruction of wound-induced glutamate dynamics
+# Physics-informed reconstruction of glutamate reporter signals across imaging gaps in wounded *Arabidopsis* leaves
 
-This repository redraws the five main figures and eight supplementary figures for *Physics-informed reconstruction of wound-induced glutamate dynamics from interrupted fluorescence imaging in Arabidopsis*. It includes the plotting code and the numerical inputs for the artwork. A CPU is sufficient. The scripts read the measured intensities, frozen reconstruction outputs and simulation results supplied in `data/`.
+This repository reproduces the five main figures and three supplementary figures in the manuscript. The scripts use the included fluorescence measurements, simulation and reconstruction outputs, and per-seed timing and activation records. Rendering runs on a CPU.
 
 ## Reproduce the figures
 
-Use Python 3.12 in a virtual environment. Install the Python dependencies from the repository root and draw the five main figures with
+The publication artwork was rendered on Windows with Python 3.12 and the Arial and Symbol fonts. Install the Python packages from the repository root, then run the main figures:
 
 ```shell
 python -m pip install -r requirements.txt
 python render_figures.py main
 ```
 
-To include the supplement, install Node.js 20.9 or later and run
+For all eight figures, install Node.js 20.9 or later and the locked JavaScript dependencies, then run:
 
 ```shell
 npm ci --prefix scripts
 python render_figures.py all
 ```
 
-To select individual figures and an output directory, run
+Use `supplement` for S1–S3 or select figures individually, for example `python render_figures.py 2 4 S3 --output-dir output`. By default, files are written to `figures/`. Every figure is exported as PNG and SVG. Figures 1–5 and S2 also have a vector PDF.
 
-```shell
-python render_figures.py 2 4 S3 --output-dir output
-```
+| Figure | Content |
+| --- | --- |
+| 1 | The interruption in recording H4 and the Product compleX-PINN architecture |
+| 2 | Wound-centred fluorescence in H4 across the interruption |
+| 3 | Regional fluorescence curves and radial maps for recordings AE2 and H3 |
+| 4 | Analytical diffusion fields and flux, field and derivative errors, and the comparison with linear interpolation and PCHIP inside the gap |
+| 5 | Model size, accuracy, run times and time to the target error |
+| S1 | Mean training time across three matched seeds for the native and fused diffusion operators |
+| S2 | Held-frame errors for three activation settings in simulation, AE2 and H3 |
+| S3 | Measured and reconstructed H8 fluorescence across transient defocus |
 
-The default output directory is `figures/`. Main figures export as PNG, PDF and SVG. Supplementary figures export as PNG and SVG, with an additional PDF for S7. Install Arial to reproduce the manuscript typography. The reference rendering used Windows, Python 3.12, Matplotlib 3.10.8 and Arial. The supplementary PNGs for S1–S6 and S8 use Sharp 0.35.5 to rasterize the final SVG.
-
-## Figures and inputs
-
-| Figure | What the scripts draw | Inputs in `data/` |
-| --- | --- | --- |
-| 1 | A measured interruption in movie H4 and the Product compleX-PINN architecture | `fig12_h4.npz` |
-| 2 | Recorded H4 intensity, reconstructed fluorescence and time courses around the wound | `fig12_h4.npz`, `fig2_product.npz` |
-| 3 | Wound-centred regions, radial maps and time courses from AE2 and H3 | `fig3_ae2.npz`, `fig3_h3.npz` |
-| 4 | Analytical and reconstructed diffusion fields, profiles, flux and per-seed errors | `fig4_fields.npz`, `fig4_errors.csv` |
-| 5 | Parameter counts, reconstruction error and time to target | `fig5_efficiency.json` |
-| S1–S4 | Absolute errors by method and withheld frame for AE2 and H3, with regular sampling or a central gap | `supplementary/local_*.npz` |
-| S5 | Reconstruction errors across complete and common hidden intervals | `supplementary/long_gaps.json` |
-| S6 | Training time for native and fused evaluations of the diffusion operator | `supplementary/fusion_time.json` |
-| S7 | Activation shapes and held-frame reconstruction errors | `supplementary/activation.json` |
-| S8 | H8 imaging and reconstruction through transient defocus | `supplementary/H8_motion.npz` |
+S1 is drawn from the recorded training times, S2 from the individual seed records, and S3 from the H8 source and reconstructed image arrays. Figure 4 uses the same twelve observations and the same gap evaluation points for the interpolation and Product comparisons.
 
 ## Data attribution
 
-Annalisa Bellandi and Christine Faulkner deposited the original Arabidopsis iGluSnFR recordings in the BioImage Archive under accession S-BIAD464. The archive lists the dataset under CC0. The microscopy inputs here are selected frames, crops and derived fluorescence measurements from those recordings. The study's frozen fits supply the model reconstructions, numerical comparisons and timings. [BioImage Archive study](https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD464) · [Dataset licence record](https://uk1s3.embassy.ebi.ac.uk/bia-integrator-data/pages/S-BIAD464.html) · [Bellandi et al., Science Advances (2022)](https://doi.org/10.1126/sciadv.abo6693)
+Annalisa Bellandi and Christine Faulkner deposited the original *Arabidopsis* iGluSnFR recordings in the BioImage Archive under accession S-BIAD464. The archive lists the dataset under CC0. The microscopy inputs here are selected frames, crops and derived fluorescence measurements from those recordings. [BioImage Archive study](https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD464) · [Dataset licence record](https://uk1s3.embassy.ebi.ac.uk/bia-integrator-data/pages/S-BIAD464.html) · [Bellandi et al., Science Advances (2022)](https://doi.org/10.1126/sciadv.abo6693)

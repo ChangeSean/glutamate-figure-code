@@ -1,0 +1,90 @@
+{
+  "observed_frames": [
+    0,
+    6,
+    13,
+    19,
+    25,
+    31,
+    69,
+    75,
+    81,
+    87,
+    94,
+    100
+  ],
+  "gap_seconds": [
+    70.0,
+    130.0
+  ],
+  "gap_point_count": 5707,
+  "scores": {
+    "linear": {
+      "field_L2_percent": 5.749103323376337,
+      "gradient_L2_percent": 12.971097122023972,
+      "time_derivative_L2_percent": 26.806159872410987,
+      "grid_field_L2_percent": 5.734301743671362
+    },
+    "pchip": {
+      "field_L2_percent": 2.068508379559093,
+      "gradient_L2_percent": 8.608939414342476,
+      "time_derivative_L2_percent": 10.036179318375272,
+      "grid_field_L2_percent": 2.068561075368779
+    },
+    "product": {
+      "field_L2_percent": {
+        "mean": 1.2678138865716853,
+        "sample_sd": 0.05830229260214238
+      },
+      "gradient_L2_percent": {
+        "mean": 4.0559719970558366,
+        "sample_sd": 0.22561307849215376
+      },
+      "time_derivative_L2_percent": {
+        "mean": 6.802592814548531,
+        "sample_sd": 0.19700245515009357
+      },
+      "grid_field_L2_percent": {
+        "mean": 1.2730592016004783,
+        "sample_sd": 0.05668392213717554
+      }
+    }
+  },
+  "product_seeds": [
+    {
+      "seed": 0,
+      "field_L2_percent": 1.2302455786165931,
+      "gradient_L2_percent": 3.8430432952744975,
+      "time_derivative_L2_percent": 6.679232358018543,
+      "grid_field_L2_percent": 1.234143365557413
+    },
+    {
+      "seed": 1,
+      "field_L2_percent": 1.2166028887177067,
+      "gradient_L2_percent": 3.995602968307347,
+      "time_derivative_L2_percent": 6.765020345509856,
+      "grid_field_L2_percent": 1.2258199692196414
+    },
+    {
+      "seed": 2,
+      "field_L2_percent": 1.3641048113597822,
+      "gradient_L2_percent": 4.324146760358353,
+      "time_derivative_L2_percent": 7.042849089221344,
+      "grid_field_L2_percent": 1.367212584809649
+    },
+    {
+      "seed": 3,
+      "field_L2_percent": 1.275515188857495,
+      "gradient_L2_percent": 4.261869614944169,
+      "time_derivative_L2_percent": 6.565774853893906,
+      "grid_field_L2_percent": 1.2792931926753737
+    },
+    {
+      "seed": 4,
+      "field_L2_percent": 1.252600965306849,
+      "gradient_L2_percent": 3.855197346394818,
+      "time_derivative_L2_percent": 6.960087426099008,
+      "grid_field_L2_percent": 1.2588268957403148
+    }
+  ]
+}

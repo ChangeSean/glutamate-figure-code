@@ -12,6 +12,8 @@ from matplotlib.colors import Normalize, TwoSlopeNorm
 from matplotlib.lines import Line2D
 from matplotlib.patches import Rectangle
 
+from symbol_greek import finish_svg, greek, inline_greek, release_symbol, use_symbol
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 
@@ -47,7 +49,7 @@ def render(output_dir):
             "font.size": 8,
             "axes.spines.right": False,
             "axes.spines.top": False,
-            "axes.linewidth": 1.0,
+            "axes.linewidth": 1.05,
             "savefig.facecolor": "white",
             "text.color": "#202932",
             "axes.labelcolor": "#202932",
@@ -55,6 +57,8 @@ def render(output_dir):
             "svg.fonttype": "none",
         }
     )
+    symbol_font = use_symbol()
+    delta_f = inline_greek("Δ") + "F/F"
     fit_color = "#116676"
     unused_color = "#3b454b"
     gap_color = "#a84c23"
@@ -64,7 +68,8 @@ def render(output_dir):
     dff_norm = TwoSlopeNorm(vcenter=0, vmin=dff_min, vmax=dff_max)
 
     fig = plt.figure(figsize=(6.48, 4.41))
-    fig.text(0.13, 0.963, "a   H4 imaging interruption", fontsize=9, weight="bold")
+    fig.text(0.13, 0.963, "a", fontsize=8 * 6.48 / 6.45, weight="bold")
+    fig.text(0.157, 0.963, "H4 imaging interruption", fontsize=9, weight="bold")
     sheet = fig.add_gridspec(
         2,
         6,
@@ -88,7 +93,7 @@ def render(output_dir):
     fig.text(
         0.118,
         0.544,
-        "Estimated\nΔF/F",
+        "Estimated\n" + delta_f,
         ha="right",
         va="center",
         fontsize=8,
@@ -137,11 +142,10 @@ def render(output_dir):
 
     cax = fig.add_axes([0.934, 0.468, 0.014, 0.145])
     cb = fig.colorbar(image, cax=cax, ticks=[-0.1, 0, 0.3, 0.6])
-    cb.ax.tick_params(labelsize=8, length=2, pad=1.6, width=1)
+    cb.ax.tick_params(labelsize=8, length=2, pad=1.6, width=1.05)
 
-    fig.text(
-        0.13, 0.401, "b   Fluorescence by wound distance", fontsize=9, weight="bold"
-    )
+    fig.text(0.13, 0.401, "b", fontsize=8 * 6.48 / 6.45, weight="bold")
+    fig.text(0.157, 0.401, "Fluorescence by wound distance", fontsize=9, weight="bold")
     fig.legend(
         handles=[
             Line2D(
@@ -152,6 +156,7 @@ def render(output_dir):
                 linestyle="none",
                 label="Fitted observation",
                 ms=4.5,
+                mew=1.05,
             ),
             Line2D(
                 [],
@@ -162,9 +167,10 @@ def render(output_dir):
                 linestyle="none",
                 label="Withheld observation",
                 ms=4.5,
+                mew=1.05,
             ),
             Line2D([], [], color="#41515d", lw=1.35, label="Product estimate"),
-            Rectangle((0, 0), 1, 1, color=gap_fill, label="Excluded interval"),
+            Rectangle((0, 0), 1, 1, color=gap_fill, linewidth=1.05, label="Excluded interval"),
         ],
         loc="upper left",
         bbox_to_anchor=(0.127, 0.379),
@@ -193,7 +199,7 @@ def render(output_dir):
         original_trace = regional_mean[:, j]
         trace = np.interp(plot_times, local_time, original_trace)
         color = curve_colors[j]
-        ax.axvspan(gap_start, gap_end, color=gap_fill, zorder=0)
+        ax.axvspan(gap_start, gap_end, color=gap_fill, linewidth=1.05, zorder=0)
         for use, style in [(left, "-"), (inside, "--"), (right, "-")]:
             ax.plot(plot_times[use], trace[use], linestyle=style, color=color, lw=1.45)
         for group, face in [(FIT_FRAMES, color), (UNUSED_FRAMES, "white")]:
@@ -203,7 +209,7 @@ def render(output_dir):
                 s=16,
                 facecolors=face,
                 edgecolors=color,
-                linewidths=1.0,
+                linewidths=1.05,
                 zorder=4,
                 clip_on=False,
             )
@@ -212,10 +218,10 @@ def render(output_dir):
         ax.set_xticks([15, 20, 25, 30, 35])
         ax.set_yticks([0, 0.1, 0.2])
         ax.set_title(f"{lo}–{hi} µm", fontsize=8.4, pad=3)
-        ax.grid(axis="y", color="#dbe0e3", lw=1.0)
-        ax.tick_params(labelsize=8, pad=2, length=2, width=1)
+        ax.grid(axis="y", color="#dbe0e3", lw=1.05)
+        ax.tick_params(labelsize=8, pad=2, length=2, width=1.05)
         if j == 0:
-            ax.set_ylabel("Mean ΔF/F", fontsize=8)
+            ax.set_ylabel("Mean " + delta_f, fontsize=8)
         else:
             ax.tick_params(labelleft=False)
         if j == 1:
@@ -224,6 +230,8 @@ def render(output_dir):
     for ext in ("png", "pdf", "svg"):
         fig.savefig(output_dir / f"Figure2_real_interruption.{ext}", dpi=430)
     plt.close(fig)
+    finish_svg(output_dir / 'Figure2_real_interruption.svg')
+    release_symbol(symbol_font)
 
 
 if __name__ == "__main__":

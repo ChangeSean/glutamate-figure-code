@@ -8,14 +8,14 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 MAIN = tuple(str(i) for i in range(1, 6))
-SUPPLEMENT = tuple(f"S{i}" for i in range(1, 9))
+SUPPLEMENT = tuple(f"S{i}" for i in range(1, 4))
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "figures", nargs="*", metavar="FIG",
-        help="1–5, S1–S8, main, supplement, or all (default)",
+        help="1–5, S1–S3, main, supplement, or all (default)",
     )
     parser.add_argument(
         "--output-dir", type=Path, default=ROOT / "figures",
@@ -31,7 +31,7 @@ def main():
         elif figure in MAIN or figure in SUPPLEMENT:
             selected.add(figure)
         else:
-            parser.error(f"unrecognized figure {value!r}. Choose 1–5, S1–S8, main, supplement or all.")
+            parser.error(f"unrecognized figure {value!r}. Choose 1–5, S1–S3, main, supplement or all.")
 
     out = args.output_dir.resolve()
     out.mkdir(parents=True, exist_ok=True)
