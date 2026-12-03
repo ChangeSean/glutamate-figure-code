@@ -1,0 +1,7 @@
+# Exact experiment versions. Python 3.12 on Windows.
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.3.1+cu118
+numpy==1.26.2
+scipy==1.11.4
+matplotlib==3.10.8
+Pillow==10.1.0

@@ -1,0 +1,74 @@
+{
+  "version": "article-20261103-no-trajectory",
+  "D_um2_s": 116.0,
+  "methods": {
+    "product": 4097,
+    "traditional": 33665,
+    "copinn": 51072,
+    "spinn": 51072,
+    "cwp": 33665
+  },
+  "architecture": {
+    "product_units": 256,
+    "tanh_hidden_layers": 3,
+    "tanh_width": 128,
+    "axis_width": 64,
+    "axis_rank": 64,
+    "axis_layers": 4
+  },
+  "simulation": {
+    "steps": 8000,
+    "LR": 0.02,
+    "PDE_weight": 0.0001,
+    "pretrain": 0,
+    "ramp": 0,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "real": {
+    "steps": 8000,
+    "LR": 0.02,
+    "PDE_weight": 0.0001,
+    "pretrain": 0,
+    "ramp": 0,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "optimizer": "Adam, cosine to zero, gradient clip norm 1",
+  "data_batch": 4096,
+  "PDE_batch": 2048,
+  "checkpoint": "final",
+  "common_calibration": {
+    "gain_ridge": 0.001,
+    "offset_ridge": 0.01,
+    "gain_bounds": [
+      0.25,
+      4.0
+    ],
+    "fit": "observed real frames only; simulation identity"
+  },
+  "all_methods_CUDA_graph": true,
+  "Product": "fused exact coordinate and parameter derivatives",
+  "benchmark_fits": 660,
+  "simulation_fits": 150,
+  "real_fits": 510,
+  "activation_new": 22,
+  "activation_reused": 11,
+  "qualitative_fits": 6,
+  "no_new_training_in_package_assembly": true,
+  "excluded_from_article": [
+    "RoPINN",
+    "controlled-noise experiment",
+    "old pretraining simulation",
+    "old Figure5E error trajectories"
+  ],
+  "provenance_warning": "original_recipe_records retain historical protocol fields byte-for-byte. article_protocol.json and actual selected run histories govern this release."
+}

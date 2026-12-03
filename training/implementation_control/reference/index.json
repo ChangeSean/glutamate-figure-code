@@ -1,0 +1,36 @@
+{
+  "stream_sha256": "5553f6a155b5cf07cc117294ac69a165c029e51964303c1a5c36f581ec325c27",
+  "timing": [
+    {
+      "method": "product",
+      "timing": "reference/product/timing.json",
+      "timing_sha256": "d08b3ddbd86295846d035d92b3be33c3806d71dfef059585e23eac636ef114d9",
+      "history": "reference/product/accuracy_time.json",
+      "history_sha256": "32cb02b27ac9517a010dcde1d864ea81f17447648379fd8625d4fdd0310daff6",
+      "neural_parameters": 4097
+    },
+    {
+      "method": "traditional",
+      "timing": "reference/traditional/timing.json",
+      "timing_sha256": "a2cd0dbbdefabf11afdb40791b79f3bfd644fe2382fbca3c188cce0413829937",
+      "history": "reference/traditional/accuracy_time.json",
+      "history_sha256": "1d3101071c1f6fe38bbb9292affd0417342fa876e39d1d042a1172fcd4695982",
+      "neural_parameters": 33665
+    },
+    {
+      "method": "spinn",
+      "timing": "reference/spinn/timing.json",
+      "timing_sha256": "80ce00c6c9be034d03320da37f398f75807b77a3505acbc4f6d5152a5fd1ea33",
+      "history": "reference/spinn/accuracy_time.json",
+      "history_sha256": "40a908ffe553e0cdc7ac6c9a5e9975b0292872416f54ce847ea7fefa82fc23c6",
+      "neural_parameters": 51072
+    }
+  ],
+  "archived_source_sha256": {
+    "run_glutamate_axis_training_upgrade.py": "1c9bf4c761064e0cbde6557db6bbbb3ee007c194afa7ef148f88c9a0db847701",
+    "run_glutamate_AE2_pure_with_postprocessing.py": "5a439aac6df033a2988d45c2cf83abe90ac3b7e2ad4175d37ae1a60588e9cada",
+    "physical_recovery_evaluate.py": "9defc17b634a6bed074649442f59c2bfe5f36ab43d91258c16dd6d349d7dab4c",
+    "benchmark.py": "3356b826675d2a05dbc6f3d76796ff74844b66bdc5c381f820ee1dc370aa3837",
+    "benchmark_traditional.py": "3abce22457cadb2da42f68a4d908b72e8a8e286122d228280ed3d9b99cda239e"
+  }
+}

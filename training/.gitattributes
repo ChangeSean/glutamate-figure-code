@@ -1,0 +1,4 @@
+# Preserve original source and verified manifest/metadata bytes on every checkout.
+recipes/** -text
+configs/** -text
+05_data/prepared/**/dataset.json -text

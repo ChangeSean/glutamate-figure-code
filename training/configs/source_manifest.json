@@ -1,0 +1,481 @@
+{
+  "origin": "Frozen training sources in 04_code/frozen_recipes and 08_reproducibility of the article review archive.",
+  "archive_sha256": {
+    "records.json": "5fc1cd2b5a7a6f645dc43c3f86187cef81d689a1b9cd137d8f2b9f32b8c0f8c7",
+    "datasets.json": "6c8b80b8844a28298c9a1a61b790fd96f698c9f31f4dcfad9f7b06a13a33254b",
+    "article_protocol.json": "a5fc9e210d47c25441d80e5d2b14c1334156cd68e4665cdbd6040ab22327163e"
+  },
+  "local_config_sha256": {
+    "article_protocol.json": "a5fc9e210d47c25441d80e5d2b14c1334156cd68e4665cdbd6040ab22327163e",
+    "datasets.json": "c6e6b02ba0c83624adeb14c6084d6275d2688d661c390e607d8c457967bebd84",
+    "records.json": "dff4a218e26eebfa3d832b6a95e83d5ce32e13b5b4d52908ba6040c77d8c4263"
+  },
+  "recipes": {
+    "activation": {
+      "cauchy.py": {
+        "path": "recipes/shared/cauchy.py",
+        "sha256": "4d366b7a9953ca884c1237077e5e069cd21455190abca195b6efb4f46fa6fe2a"
+      },
+      "glutamate_capacity_models.py": {
+        "path": "recipes/shared/glutamate_capacity_models.py",
+        "sha256": "15659e6e5495bd4195210e5c569f1cb7fe110eb58b2946a891a09e203ca03cb2"
+      },
+      "glutamate_copinn.py": {
+        "path": "recipes/shared/glutamate_copinn.py",
+        "sha256": "a37d8d1737361927fd9acd78aebc08ef6e7612f117dfd71e7925644f0638a4a9"
+      },
+      "glutamate_cwp_notebook.py": {
+        "path": "recipes/shared/glutamate_cwp_notebook.py",
+        "sha256": "46aeaf8b3a10bbba35ce5ceb0f03b56ba76db4d588fd738d448db8c6a61d1fcb"
+      },
+      "glutamate_graph_training.py": {
+        "path": "recipes/shared/glutamate_graph_training.py",
+        "sha256": "79d738b4fc07752d2740914b18abe7701d88b77dcce6a7c1f551ba565f6ff28f"
+      },
+      "glutamate_init_activation_model.py": {
+        "path": "recipes/shared/glutamate_init_activation_model.py",
+        "sha256": "a5cc81e479fd8814f5b8b9741c371719c71c8365c51bd23d943881aba886df96"
+      },
+      "glutamate_lightweight_product.py": {
+        "path": "recipes/shared/glutamate_lightweight_product.py",
+        "sha256": "a635090c21c033314931178ac47d3e0e6c46736f408970dc2d8cc65cae7839f8"
+      },
+      "glutamate_product_axis_evaluation.py": {
+        "path": "recipes/shared/glutamate_product_axis_evaluation.py",
+        "sha256": "afec77607563a8389b06144b010baf49706d0ab448a419424a0c8e9064131518"
+      },
+      "glutamate_spinn.py": {
+        "path": "recipes/shared/glutamate_spinn.py",
+        "sha256": "4a0683659e345f035af3140968d303a90ed958e5eb90ea5fba67dfd9e040f07a"
+      },
+      "glutamate_synthetic_axis_graphs.py": {
+        "path": "recipes/shared/glutamate_synthetic_axis_graphs.py",
+        "sha256": "4ed68f717e570a485105a802aa0b6dcb05fe739f7e34451bc92e93dd8deef960"
+      },
+      "glutamate_synthetic_graphs.py": {
+        "path": "recipes/shared/glutamate_synthetic_graphs.py",
+        "sha256": "2048efac5c932d1486f4ee298208366db7eb08f0d81adf580b9e1c48c185597b"
+      },
+      "physical_recovery_data.py": {
+        "path": "recipes/activation/physical_recovery_data.py",
+        "sha256": "b44b09ad2f3997fd18af0c71c20acb406b187396cc786aef96701438def34344"
+      },
+      "physical_recovery_train.py": {
+        "path": "recipes/activation/physical_recovery_train.py",
+        "sha256": "5359b0c41171e3b5e8b75514e56fa7bf70500ea88e2771ee6b1ce01a1b8fea79"
+      },
+      "product_cauchy_cuda_runtime.py": {
+        "path": "recipes/shared/product_cauchy_cuda_runtime.py",
+        "sha256": "62a81473fd87d72152cdd3fd99c85bb0135ee145018951fcded1578a98e1ee6c"
+      },
+      "product_cauchy_fused.py": {
+        "path": "recipes/shared/product_cauchy_fused.py",
+        "sha256": "8ed1db834d2d7155b8946556a78c5f0405e0b2dbacf4bf3342eb47cf605e2124"
+      },
+      "product_cauchy_fused.cu": {
+        "path": "recipes/shared/product_cauchy_fused.cu",
+        "sha256": "cc97d5bd4be7245a7c98ebdd41a9b92d5a5f0b68549f3cefa2b023f38a3eaf33"
+      },
+      "run_glutamate_current_activation_ablation.py": {
+        "path": "recipes/activation/run_glutamate_current_activation_ablation.py",
+        "sha256": "6ef0789636b3a18fef4c30f4d91a0909dea08fc70973181e6c9cc8b68f920efc"
+      }
+    },
+    "cohort": {
+      "cauchy.py": {
+        "path": "recipes/shared/cauchy.py",
+        "sha256": "4d366b7a9953ca884c1237077e5e069cd21455190abca195b6efb4f46fa6fe2a"
+      },
+      "glutamate_capacity_models.py": {
+        "path": "recipes/shared/glutamate_capacity_models.py",
+        "sha256": "15659e6e5495bd4195210e5c569f1cb7fe110eb58b2946a891a09e203ca03cb2"
+      },
+      "glutamate_copinn.py": {
+        "path": "recipes/shared/glutamate_copinn.py",
+        "sha256": "a37d8d1737361927fd9acd78aebc08ef6e7612f117dfd71e7925644f0638a4a9"
+      },
+      "glutamate_cwp_notebook.py": {
+        "path": "recipes/shared/glutamate_cwp_notebook.py",
+        "sha256": "46aeaf8b3a10bbba35ce5ceb0f03b56ba76db4d588fd738d448db8c6a61d1fcb"
+      },
+      "glutamate_graph_training.py": {
+        "path": "recipes/shared/glutamate_graph_training.py",
+        "sha256": "79d738b4fc07752d2740914b18abe7701d88b77dcce6a7c1f551ba565f6ff28f"
+      },
+      "glutamate_init_activation_model.py": {
+        "path": "recipes/shared/glutamate_init_activation_model.py",
+        "sha256": "a5cc81e479fd8814f5b8b9741c371719c71c8365c51bd23d943881aba886df96"
+      },
+      "glutamate_lightweight_product.py": {
+        "path": "recipes/shared/glutamate_lightweight_product.py",
+        "sha256": "a635090c21c033314931178ac47d3e0e6c46736f408970dc2d8cc65cae7839f8"
+      },
+      "glutamate_product_axis_evaluation.py": {
+        "path": "recipes/shared/glutamate_product_axis_evaluation.py",
+        "sha256": "afec77607563a8389b06144b010baf49706d0ab448a419424a0c8e9064131518"
+      },
+      "glutamate_spinn.py": {
+        "path": "recipes/shared/glutamate_spinn.py",
+        "sha256": "4a0683659e345f035af3140968d303a90ed958e5eb90ea5fba67dfd9e040f07a"
+      },
+      "glutamate_synthetic_axis_graphs.py": {
+        "path": "recipes/shared/glutamate_synthetic_axis_graphs.py",
+        "sha256": "4ed68f717e570a485105a802aa0b6dcb05fe739f7e34451bc92e93dd8deef960"
+      },
+      "glutamate_synthetic_graphs.py": {
+        "path": "recipes/shared/glutamate_synthetic_graphs.py",
+        "sha256": "2048efac5c932d1486f4ee298208366db7eb08f0d81adf580b9e1c48c185597b"
+      },
+      "physical_recovery_data.py": {
+        "path": "recipes/cohort/physical_recovery_data.py",
+        "sha256": "528c1002c914f1aa2a00357d6f905bedeeb856428711580d8b345b41fcee28d5"
+      },
+      "physical_recovery_train.py": {
+        "path": "recipes/cohort/physical_recovery_train.py",
+        "sha256": "5359b0c41171e3b5e8b75514e56fa7bf70500ea88e2771ee6b1ce01a1b8fea79"
+      },
+      "product_cauchy_cuda_runtime.py": {
+        "path": "recipes/shared/product_cauchy_cuda_runtime.py",
+        "sha256": "62a81473fd87d72152cdd3fd99c85bb0135ee145018951fcded1578a98e1ee6c"
+      },
+      "product_cauchy_fused.py": {
+        "path": "recipes/shared/product_cauchy_fused.py",
+        "sha256": "8ed1db834d2d7155b8946556a78c5f0405e0b2dbacf4bf3342eb47cf605e2124"
+      },
+      "product_cauchy_fused.cu": {
+        "path": "recipes/shared/product_cauchy_fused.cu",
+        "sha256": "cc97d5bd4be7245a7c98ebdd41a9b92d5a5f0b68549f3cefa2b023f38a3eaf33"
+      }
+    },
+    "main_real": {
+      "cauchy.py": {
+        "path": "recipes/shared/cauchy.py",
+        "sha256": "4d366b7a9953ca884c1237077e5e069cd21455190abca195b6efb4f46fa6fe2a"
+      },
+      "glutamate_capacity_models.py": {
+        "path": "recipes/shared/glutamate_capacity_models.py",
+        "sha256": "15659e6e5495bd4195210e5c569f1cb7fe110eb58b2946a891a09e203ca03cb2"
+      },
+      "glutamate_copinn.py": {
+        "path": "recipes/shared/glutamate_copinn.py",
+        "sha256": "a37d8d1737361927fd9acd78aebc08ef6e7612f117dfd71e7925644f0638a4a9"
+      },
+      "glutamate_cwp_notebook.py": {
+        "path": "recipes/shared/glutamate_cwp_notebook.py",
+        "sha256": "46aeaf8b3a10bbba35ce5ceb0f03b56ba76db4d588fd738d448db8c6a61d1fcb"
+      },
+      "glutamate_graph_training.py": {
+        "path": "recipes/shared/glutamate_graph_training.py",
+        "sha256": "79d738b4fc07752d2740914b18abe7701d88b77dcce6a7c1f551ba565f6ff28f"
+      },
+      "glutamate_init_activation_model.py": {
+        "path": "recipes/shared/glutamate_init_activation_model.py",
+        "sha256": "a5cc81e479fd8814f5b8b9741c371719c71c8365c51bd23d943881aba886df96"
+      },
+      "glutamate_lightweight_product.py": {
+        "path": "recipes/shared/glutamate_lightweight_product.py",
+        "sha256": "a635090c21c033314931178ac47d3e0e6c46736f408970dc2d8cc65cae7839f8"
+      },
+      "glutamate_product_axis_evaluation.py": {
+        "path": "recipes/shared/glutamate_product_axis_evaluation.py",
+        "sha256": "afec77607563a8389b06144b010baf49706d0ab448a419424a0c8e9064131518"
+      },
+      "glutamate_spinn.py": {
+        "path": "recipes/shared/glutamate_spinn.py",
+        "sha256": "4a0683659e345f035af3140968d303a90ed958e5eb90ea5fba67dfd9e040f07a"
+      },
+      "glutamate_synthetic_axis_graphs.py": {
+        "path": "recipes/shared/glutamate_synthetic_axis_graphs.py",
+        "sha256": "4ed68f717e570a485105a802aa0b6dcb05fe739f7e34451bc92e93dd8deef960"
+      },
+      "glutamate_synthetic_graphs.py": {
+        "path": "recipes/shared/glutamate_synthetic_graphs.py",
+        "sha256": "2048efac5c932d1486f4ee298208366db7eb08f0d81adf580b9e1c48c185597b"
+      },
+      "physical_recovery_data.py": {
+        "path": "recipes/main_real/physical_recovery_data.py",
+        "sha256": "999d0d687af145fcd77bc68273ea56f07a2861cc7d633150b794c69455216481"
+      },
+      "physical_recovery_train.py": {
+        "path": "recipes/main_real/physical_recovery_train.py",
+        "sha256": "130370e1fe8eea99e156d1cdc0edfea003e3285c6d627fc94078507e6d8be429"
+      },
+      "product_cauchy_cuda_runtime.py": {
+        "path": "recipes/shared/product_cauchy_cuda_runtime.py",
+        "sha256": "62a81473fd87d72152cdd3fd99c85bb0135ee145018951fcded1578a98e1ee6c"
+      },
+      "product_cauchy_fused.py": {
+        "path": "recipes/shared/product_cauchy_fused.py",
+        "sha256": "8ed1db834d2d7155b8946556a78c5f0405e0b2dbacf4bf3342eb47cf605e2124"
+      },
+      "product_cauchy_fused.cu": {
+        "path": "recipes/shared/product_cauchy_fused.cu",
+        "sha256": "cc97d5bd4be7245a7c98ebdd41a9b92d5a5f0b68549f3cefa2b023f38a3eaf33"
+      }
+    },
+    "motion_H4": {
+      "cauchy.py": {
+        "path": "recipes/shared/cauchy.py",
+        "sha256": "4d366b7a9953ca884c1237077e5e069cd21455190abca195b6efb4f46fa6fe2a"
+      },
+      "glutamate_capacity_models.py": {
+        "path": "recipes/shared/glutamate_capacity_models.py",
+        "sha256": "15659e6e5495bd4195210e5c569f1cb7fe110eb58b2946a891a09e203ca03cb2"
+      },
+      "glutamate_copinn.py": {
+        "path": "recipes/shared/glutamate_copinn.py",
+        "sha256": "a37d8d1737361927fd9acd78aebc08ef6e7612f117dfd71e7925644f0638a4a9"
+      },
+      "glutamate_cwp_notebook.py": {
+        "path": "recipes/shared/glutamate_cwp_notebook.py",
+        "sha256": "46aeaf8b3a10bbba35ce5ceb0f03b56ba76db4d588fd738d448db8c6a61d1fcb"
+      },
+      "glutamate_graph_training.py": {
+        "path": "recipes/shared/glutamate_graph_training.py",
+        "sha256": "79d738b4fc07752d2740914b18abe7701d88b77dcce6a7c1f551ba565f6ff28f"
+      },
+      "glutamate_init_activation_model.py": {
+        "path": "recipes/shared/glutamate_init_activation_model.py",
+        "sha256": "a5cc81e479fd8814f5b8b9741c371719c71c8365c51bd23d943881aba886df96"
+      },
+      "glutamate_lightweight_product.py": {
+        "path": "recipes/shared/glutamate_lightweight_product.py",
+        "sha256": "a635090c21c033314931178ac47d3e0e6c46736f408970dc2d8cc65cae7839f8"
+      },
+      "glutamate_product_axis_evaluation.py": {
+        "path": "recipes/shared/glutamate_product_axis_evaluation.py",
+        "sha256": "afec77607563a8389b06144b010baf49706d0ab448a419424a0c8e9064131518"
+      },
+      "glutamate_spinn.py": {
+        "path": "recipes/shared/glutamate_spinn.py",
+        "sha256": "4a0683659e345f035af3140968d303a90ed958e5eb90ea5fba67dfd9e040f07a"
+      },
+      "glutamate_synthetic_axis_graphs.py": {
+        "path": "recipes/shared/glutamate_synthetic_axis_graphs.py",
+        "sha256": "4ed68f717e570a485105a802aa0b6dcb05fe739f7e34451bc92e93dd8deef960"
+      },
+      "glutamate_synthetic_graphs.py": {
+        "path": "recipes/shared/glutamate_synthetic_graphs.py",
+        "sha256": "2048efac5c932d1486f4ee298208366db7eb08f0d81adf580b9e1c48c185597b"
+      },
+      "physical_recovery_data.py": {
+        "path": "recipes/motion_H4/physical_recovery_data.py",
+        "sha256": "08e0e74bfedfc63fe9553ebb7c0d8d8a97546a0e9381b1137e0bd01d1d324d96"
+      },
+      "physical_recovery_train.py": {
+        "path": "recipes/motion_H4/physical_recovery_train.py",
+        "sha256": "5359b0c41171e3b5e8b75514e56fa7bf70500ea88e2771ee6b1ce01a1b8fea79"
+      },
+      "product_cauchy_cuda_runtime.py": {
+        "path": "recipes/shared/product_cauchy_cuda_runtime.py",
+        "sha256": "62a81473fd87d72152cdd3fd99c85bb0135ee145018951fcded1578a98e1ee6c"
+      },
+      "product_cauchy_fused.py": {
+        "path": "recipes/shared/product_cauchy_fused.py",
+        "sha256": "8ed1db834d2d7155b8946556a78c5f0405e0b2dbacf4bf3342eb47cf605e2124"
+      },
+      "product_cauchy_fused.cu": {
+        "path": "recipes/shared/product_cauchy_fused.cu",
+        "sha256": "cc97d5bd4be7245a7c98ebdd41a9b92d5a5f0b68549f3cefa2b023f38a3eaf33"
+      }
+    },
+    "motion_H8": {
+      "cauchy.py": {
+        "path": "recipes/shared/cauchy.py",
+        "sha256": "4d366b7a9953ca884c1237077e5e069cd21455190abca195b6efb4f46fa6fe2a"
+      },
+      "glutamate_capacity_models.py": {
+        "path": "recipes/shared/glutamate_capacity_models.py",
+        "sha256": "15659e6e5495bd4195210e5c569f1cb7fe110eb58b2946a891a09e203ca03cb2"
+      },
+      "glutamate_copinn.py": {
+        "path": "recipes/shared/glutamate_copinn.py",
+        "sha256": "a37d8d1737361927fd9acd78aebc08ef6e7612f117dfd71e7925644f0638a4a9"
+      },
+      "glutamate_cwp_notebook.py": {
+        "path": "recipes/shared/glutamate_cwp_notebook.py",
+        "sha256": "46aeaf8b3a10bbba35ce5ceb0f03b56ba76db4d588fd738d448db8c6a61d1fcb"
+      },
+      "glutamate_graph_training.py": {
+        "path": "recipes/shared/glutamate_graph_training.py",
+        "sha256": "79d738b4fc07752d2740914b18abe7701d88b77dcce6a7c1f551ba565f6ff28f"
+      },
+      "glutamate_init_activation_model.py": {
+        "path": "recipes/shared/glutamate_init_activation_model.py",
+        "sha256": "a5cc81e479fd8814f5b8b9741c371719c71c8365c51bd23d943881aba886df96"
+      },
+      "glutamate_lightweight_product.py": {
+        "path": "recipes/shared/glutamate_lightweight_product.py",
+        "sha256": "a635090c21c033314931178ac47d3e0e6c46736f408970dc2d8cc65cae7839f8"
+      },
+      "glutamate_product_axis_evaluation.py": {
+        "path": "recipes/shared/glutamate_product_axis_evaluation.py",
+        "sha256": "afec77607563a8389b06144b010baf49706d0ab448a419424a0c8e9064131518"
+      },
+      "glutamate_spinn.py": {
+        "path": "recipes/shared/glutamate_spinn.py",
+        "sha256": "4a0683659e345f035af3140968d303a90ed958e5eb90ea5fba67dfd9e040f07a"
+      },
+      "glutamate_synthetic_axis_graphs.py": {
+        "path": "recipes/shared/glutamate_synthetic_axis_graphs.py",
+        "sha256": "4ed68f717e570a485105a802aa0b6dcb05fe739f7e34451bc92e93dd8deef960"
+      },
+      "glutamate_synthetic_graphs.py": {
+        "path": "recipes/shared/glutamate_synthetic_graphs.py",
+        "sha256": "2048efac5c932d1486f4ee298208366db7eb08f0d81adf580b9e1c48c185597b"
+      },
+      "physical_recovery_data.py": {
+        "path": "recipes/motion_H8/physical_recovery_data.py",
+        "sha256": "1dd6d8d6b2c0cf39f9ede3eea6de91d916a5b64ef6fbf2068b6031d511f2217f"
+      },
+      "physical_recovery_train.py": {
+        "path": "recipes/motion_H8/physical_recovery_train.py",
+        "sha256": "5359b0c41171e3b5e8b75514e56fa7bf70500ea88e2771ee6b1ce01a1b8fea79"
+      },
+      "product_cauchy_cuda_runtime.py": {
+        "path": "recipes/shared/product_cauchy_cuda_runtime.py",
+        "sha256": "62a81473fd87d72152cdd3fd99c85bb0135ee145018951fcded1578a98e1ee6c"
+      },
+      "product_cauchy_fused.py": {
+        "path": "recipes/shared/product_cauchy_fused.py",
+        "sha256": "8ed1db834d2d7155b8946556a78c5f0405e0b2dbacf4bf3342eb47cf605e2124"
+      },
+      "product_cauchy_fused.cu": {
+        "path": "recipes/shared/product_cauchy_fused.cu",
+        "sha256": "cc97d5bd4be7245a7c98ebdd41a9b92d5a5f0b68549f3cefa2b023f38a3eaf33"
+      }
+    },
+    "real_stress": {
+      "cauchy.py": {
+        "path": "recipes/shared/cauchy.py",
+        "sha256": "4d366b7a9953ca884c1237077e5e069cd21455190abca195b6efb4f46fa6fe2a"
+      },
+      "glutamate_capacity_models.py": {
+        "path": "recipes/shared/glutamate_capacity_models.py",
+        "sha256": "15659e6e5495bd4195210e5c569f1cb7fe110eb58b2946a891a09e203ca03cb2"
+      },
+      "glutamate_copinn.py": {
+        "path": "recipes/shared/glutamate_copinn.py",
+        "sha256": "a37d8d1737361927fd9acd78aebc08ef6e7612f117dfd71e7925644f0638a4a9"
+      },
+      "glutamate_cwp_notebook.py": {
+        "path": "recipes/shared/glutamate_cwp_notebook.py",
+        "sha256": "46aeaf8b3a10bbba35ce5ceb0f03b56ba76db4d588fd738d448db8c6a61d1fcb"
+      },
+      "glutamate_graph_training.py": {
+        "path": "recipes/shared/glutamate_graph_training.py",
+        "sha256": "79d738b4fc07752d2740914b18abe7701d88b77dcce6a7c1f551ba565f6ff28f"
+      },
+      "glutamate_init_activation_model.py": {
+        "path": "recipes/shared/glutamate_init_activation_model.py",
+        "sha256": "a5cc81e479fd8814f5b8b9741c371719c71c8365c51bd23d943881aba886df96"
+      },
+      "glutamate_lightweight_product.py": {
+        "path": "recipes/shared/glutamate_lightweight_product.py",
+        "sha256": "a635090c21c033314931178ac47d3e0e6c46736f408970dc2d8cc65cae7839f8"
+      },
+      "glutamate_product_axis_evaluation.py": {
+        "path": "recipes/shared/glutamate_product_axis_evaluation.py",
+        "sha256": "afec77607563a8389b06144b010baf49706d0ab448a419424a0c8e9064131518"
+      },
+      "glutamate_spinn.py": {
+        "path": "recipes/shared/glutamate_spinn.py",
+        "sha256": "4a0683659e345f035af3140968d303a90ed958e5eb90ea5fba67dfd9e040f07a"
+      },
+      "glutamate_synthetic_axis_graphs.py": {
+        "path": "recipes/shared/glutamate_synthetic_axis_graphs.py",
+        "sha256": "4ed68f717e570a485105a802aa0b6dcb05fe739f7e34451bc92e93dd8deef960"
+      },
+      "glutamate_synthetic_graphs.py": {
+        "path": "recipes/shared/glutamate_synthetic_graphs.py",
+        "sha256": "2048efac5c932d1486f4ee298208366db7eb08f0d81adf580b9e1c48c185597b"
+      },
+      "physical_recovery_data.py": {
+        "path": "recipes/real_stress/physical_recovery_data.py",
+        "sha256": "e2e917ea649ad9434cdca46b41d195ccc012aed2943e3200e4cefbdf7d977099"
+      },
+      "physical_recovery_train.py": {
+        "path": "recipes/real_stress/physical_recovery_train.py",
+        "sha256": "130370e1fe8eea99e156d1cdc0edfea003e3285c6d627fc94078507e6d8be429"
+      },
+      "product_cauchy_cuda_runtime.py": {
+        "path": "recipes/shared/product_cauchy_cuda_runtime.py",
+        "sha256": "62a81473fd87d72152cdd3fd99c85bb0135ee145018951fcded1578a98e1ee6c"
+      },
+      "product_cauchy_fused.py": {
+        "path": "recipes/shared/product_cauchy_fused.py",
+        "sha256": "8ed1db834d2d7155b8946556a78c5f0405e0b2dbacf4bf3342eb47cf605e2124"
+      },
+      "product_cauchy_fused.cu": {
+        "path": "recipes/shared/product_cauchy_fused.cu",
+        "sha256": "cc97d5bd4be7245a7c98ebdd41a9b92d5a5f0b68549f3cefa2b023f38a3eaf33"
+      }
+    },
+    "simulation": {
+      "cauchy.py": {
+        "path": "recipes/shared/cauchy.py",
+        "sha256": "4d366b7a9953ca884c1237077e5e069cd21455190abca195b6efb4f46fa6fe2a"
+      },
+      "glutamate_capacity_models.py": {
+        "path": "recipes/shared/glutamate_capacity_models.py",
+        "sha256": "15659e6e5495bd4195210e5c569f1cb7fe110eb58b2946a891a09e203ca03cb2"
+      },
+      "glutamate_copinn.py": {
+        "path": "recipes/shared/glutamate_copinn.py",
+        "sha256": "a37d8d1737361927fd9acd78aebc08ef6e7612f117dfd71e7925644f0638a4a9"
+      },
+      "glutamate_cwp_notebook.py": {
+        "path": "recipes/shared/glutamate_cwp_notebook.py",
+        "sha256": "46aeaf8b3a10bbba35ce5ceb0f03b56ba76db4d588fd738d448db8c6a61d1fcb"
+      },
+      "glutamate_graph_training.py": {
+        "path": "recipes/shared/glutamate_graph_training.py",
+        "sha256": "79d738b4fc07752d2740914b18abe7701d88b77dcce6a7c1f551ba565f6ff28f"
+      },
+      "glutamate_init_activation_model.py": {
+        "path": "recipes/shared/glutamate_init_activation_model.py",
+        "sha256": "a5cc81e479fd8814f5b8b9741c371719c71c8365c51bd23d943881aba886df96"
+      },
+      "glutamate_lightweight_product.py": {
+        "path": "recipes/shared/glutamate_lightweight_product.py",
+        "sha256": "a635090c21c033314931178ac47d3e0e6c46736f408970dc2d8cc65cae7839f8"
+      },
+      "glutamate_product_axis_evaluation.py": {
+        "path": "recipes/shared/glutamate_product_axis_evaluation.py",
+        "sha256": "afec77607563a8389b06144b010baf49706d0ab448a419424a0c8e9064131518"
+      },
+      "glutamate_spinn.py": {
+        "path": "recipes/shared/glutamate_spinn.py",
+        "sha256": "4a0683659e345f035af3140968d303a90ed958e5eb90ea5fba67dfd9e040f07a"
+      },
+      "glutamate_synthetic_axis_graphs.py": {
+        "path": "recipes/shared/glutamate_synthetic_axis_graphs.py",
+        "sha256": "4ed68f717e570a485105a802aa0b6dcb05fe739f7e34451bc92e93dd8deef960"
+      },
+      "glutamate_synthetic_graphs.py": {
+        "path": "recipes/shared/glutamate_synthetic_graphs.py",
+        "sha256": "2048efac5c932d1486f4ee298208366db7eb08f0d81adf580b9e1c48c185597b"
+      },
+      "physical_recovery_data.py": {
+        "path": "recipes/simulation/physical_recovery_data.py",
+        "sha256": "82083706b4cfe8cc8979c4b7bc90bf506c0ae5b4e00df22522824012a44dd241"
+      },
+      "physical_recovery_train.py": {
+        "path": "recipes/simulation/physical_recovery_train.py",
+        "sha256": "5359b0c41171e3b5e8b75514e56fa7bf70500ea88e2771ee6b1ce01a1b8fea79"
+      },
+      "product_cauchy_cuda_runtime.py": {
+        "path": "recipes/shared/product_cauchy_cuda_runtime.py",
+        "sha256": "62a81473fd87d72152cdd3fd99c85bb0135ee145018951fcded1578a98e1ee6c"
+      },
+      "product_cauchy_fused.py": {
+        "path": "recipes/shared/product_cauchy_fused.py",
+        "sha256": "8ed1db834d2d7155b8946556a78c5f0405e0b2dbacf4bf3342eb47cf605e2124"
+      },
+      "product_cauchy_fused.cu": {
+        "path": "recipes/shared/product_cauchy_fused.cu",
+        "sha256": "cc97d5bd4be7245a7c98ebdd41a9b92d5a5f0b68549f3cefa2b023f38a3eaf33"
+      }
+    }
+  }
+}

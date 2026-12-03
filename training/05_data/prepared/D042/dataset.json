@@ -1,0 +1,62 @@
+{
+  "kind": "real",
+  "movie": "local_H_8",
+  "condition": "motion22to24",
+  "source": "Fig5_FigS13/Fig5_panel_H/iGluSnFR series 8.czi",
+  "source_window": [
+    15,
+    100
+  ],
+  "observation_frames": [
+    15,
+    21,
+    25,
+    33,
+    42,
+    50,
+    58,
+    67,
+    75,
+    83,
+    92,
+    100
+  ],
+  "excluded_motion_frames": [
+    22,
+    23,
+    24
+  ],
+  "exclusion_basis": "source-only inspection: transient defocus, frames22–24; recovered by25",
+  "observation_count": 12,
+  "baseline_extra_frame": 0,
+  "source_figure_frames": [
+    18,
+    21,
+    22,
+    23,
+    24,
+    25,
+    28,
+    35
+  ],
+  "grid": [
+    256,
+    256
+  ],
+  "full_field_without_crop": true,
+  "length_um": 2306.8893921044814,
+  "time_span_s": 169.993992,
+  "raw_display_limits": [
+    405.4375,
+    1851.5172500000044
+  ],
+  "dff_display_limits": [
+    -0.2937272519638859,
+    0.8027434516802077
+  ],
+  "excluded_intensities_read_by_training": false,
+  "excluded_intensities_read_by_calibration": false,
+  "train_sha256": "3ba029a66d6264fdd834db33cda75c91144244d9f2c863e905583d99f171b482",
+  "no_registration_warp": true,
+  "accuracy_in_motion_gap_not_reported": true
+}

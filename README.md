@@ -1,10 +1,14 @@
 # Physics-informed reconstruction of glutamate reporter signals across imaging gaps in wounded *Arabidopsis* leaves
 
-This repository reproduces the five main figures and three supplementary figures in the manuscript. The scripts use the included fluorescence measurements, simulation and reconstruction outputs, and per-seed timing and activation records. Rendering runs on a CPU.
+This repository contains the Product compleX-PINN model, the frozen training recipes for the manuscript comparisons, and the code and inputs for five main figures and three supplementary figures.
+
+## Train the models
+
+The [training guide](training/README.md) lists the model sources, record identifiers and instructions for fitting an individual recording or the analytical simulation. Each record selects its method, observation split, seed and training configuration. The archived CUDA training implementation targets Windows with an NVIDIA GPU. Use the bundled observation files to repeat a fit. The supplementary timing experiment has its own [implementation and instructions](training/implementation_control/README.md).
 
 ## Reproduce the figures
 
-The publication artwork was rendered on Windows with Python 3.12 and the Arial and Symbol fonts. Install the Python packages from the repository root, then run the main figures:
+Drawing the figures uses a CPU and the included measurements and reconstruction outputs. The publication artwork was rendered on Windows with Python 3.12 and the Arial and Symbol fonts. Install the Python packages from the repository root, then run the main figures:
 
 ```shell
 python -m pip install -r requirements.txt

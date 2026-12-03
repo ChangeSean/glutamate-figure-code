@@ -1,0 +1,53 @@
+{
+  "method": "traditional",
+  "backend": "new",
+  "repeat": "warm",
+  "steps": 8000,
+  "seed": 0,
+  "neural_parameters": 33665,
+  "stream_sha256": "5553f6a155b5cf07cc117294ac69a165c029e51964303c1a5c36f581ec325c27",
+  "stages_seconds": {
+    "data_setup_including_sampling": 0.7801367999636568,
+    "capture_including_warmup": 0.08618800004478544,
+    "remaining_updates": 16.95616100000916,
+    "save_final_checkpoint": 0.0012312000035308301,
+    "predict_calibrate_score": 0.11418229999253526,
+    "save_compressed_predictions": 0.1527137000230141
+  },
+  "training_capture_and_updates_seconds": 17.042349000053946,
+  "metrics": {
+    "whole_held": {
+      "relative_L2_percent": 7.202752825666717,
+      "RMSE": 0.03413433922658133,
+      "correlation": 0.9968498731889641
+    },
+    "gap": {
+      "relative_L2_percent": 9.485026351911992,
+      "RMSE": 0.04536857827172693,
+      "correlation": 0.9952826984042347
+    }
+  },
+  "pipeline_seconds": 18.09068570000818,
+  "torch_version": "2.3.1+cu118",
+  "device": "NVIDIA GeForce RTX 4060",
+  "targets": {
+    "6": null,
+    "7": null,
+    "8": {
+      "step": 750,
+      "train_s": 1.6933084999909624,
+      "prediction_calibration_seconds": 0.0581133000086993,
+      "setup_train_and_readout_seconds": 2.5315585999633186,
+      "train_and_readout_seconds": 1.7514217999996617,
+      "whole_held_relative_L2_percent": 7.602919516006067
+    },
+    "10": {
+      "step": 500,
+      "train_s": 1.1568194999708794,
+      "prediction_calibration_seconds": 0.05851040000561625,
+      "setup_train_and_readout_seconds": 1.9954666999401525,
+      "train_and_readout_seconds": 1.2153298999764957,
+      "whole_held_relative_L2_percent": 8.023114238106
+    }
+  }
+}

@@ -1,0 +1,3 @@
+# Archived timings use original CRLF bytes; their SHA-256 values identify these records.
+*/timing.json -text
+*/accuracy_time.json -text
